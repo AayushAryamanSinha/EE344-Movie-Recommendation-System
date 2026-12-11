@@ -1,0 +1,12 @@
+{
+  "demo": false,
+  "ratings": 100836,
+  "users": 610,
+  "movies": 9742,
+  "density": 0.016968273253211548,
+  "train": 64960,
+  "validation": 15936,
+  "test": 19940,
+  "best": 4,
+  "final_training_rmse": 0.7669573709279206
+}
